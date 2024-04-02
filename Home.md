@@ -31,6 +31,13 @@ RewriteCond %{HTTP_USER_AGENT} "^Axis Companion" [NC]
 
 Therefore these restrictions can easily be overcame by simply using the header `User-Agent: Axis Companion` or by adding `Axis-Orig-Sw=true` to the query string.
 
+The default creds are `root:pass`
+
+For example, accessing the cameras RTSP stream:
+```
+rtsp://<ip>/axis-media/media.amp?videocodec=h265&Axis-Orig-Sw=true
+```
+
 ***
 
 At this time the easiest way to modify the camera's config is directly through the API, since the cameras do not seem to have a local admin panel.
