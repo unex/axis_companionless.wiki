@@ -53,4 +53,5 @@ Tested cameras:
 
 * [Dome mini LE](https://www.axis.com/products/axis-companion-dome-mini-le/support)
 * [Bullet mini LE](https://www.axis.com/products/axis-companion-bullet-mini-le/support)
+* [Eye Mini L](https://www.axis.com/products/axis-companion-eye-mini-l/support)
 
