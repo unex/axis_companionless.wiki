@@ -44,6 +44,11 @@ At this time the easiest way to modify the camera's config is directly through t
 
 ***
 
+Firmware can be downloaded directly from:
+https://www.axis.com/ftp/pub/axis/software/MPQT/
+
+***
+
 Tested cameras:
 
 * [Dome mini LE](https://www.axis.com/products/axis-companion-dome-mini-le/support)
